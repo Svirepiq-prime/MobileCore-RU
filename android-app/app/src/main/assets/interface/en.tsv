@@ -2,6 +2,7 @@
 % · 最高温度	% · Peak temperature
 0.8B 小模型（可选）	Small 0.8B model (optional)
 1/5 设备检查	1/5 Device check
+135M 文本 GGUF；主机基础检查仅 2/3（复述任务拒绝），Android 关键词检查 3/3；跨运行环境结果不一致，保留质量未通过状态。	135M text GGUF. Host 2/3 (refused repetition), Android keyword tests 3/3. Inconsistent results failed quality checks.
 1θ/2θ 保留为论文规则基线；Agentic 路由只能从已注册的 CLIP、VLM 与候选验证工具中选择。	1θ/2θ follow the paper. Agentic routing selects only registered CLIP, VLM and candidate verification tools.
 2/5 加载模型	2/5 Load model
 3 次 · 可入榜	3 runs · Ranked
@@ -11,6 +12,10 @@
 5/5 生成结果	5/5 Results
 API 请求失败	API request failed
 Agent 调度审计	Agent audit
+Bartowski 转换的 360M 文本模型；固定 GGUF 通过主机与 Android AVD 文本冒烟（各 3/3）、加载和卸载；非真机性能或任务质量验证。	Bartowski 360M text conversion. Pinned GGUF passed loading, unloading and text checks (3/3 each) on host and Android AVD. Device performance and quality untested.
+Bartowski 转换的 SmolLM3 3B 文本 GGUF；已锁定来源，尚无本项目运行验证。	SmolLM3 3B text GGUF by Bartowski. Source pinned. Untested here.
+Bartowski 转换的数学 GGUF；主机将输出预算调至 256 后通过基础检查，但 Android 在 32/256 预算下均出现提问复述循环（2/3），保留失败状态，不开放安装。	Math GGUF by Bartowski passed host tests at 256 tokens. Android repeated prompts (2/3) at both 32 and 256. Installation blocked.
+Bartowski 转换的轻量图文模型；已完成端侧实验，但 VLM 输出偏置未通过质量门禁。	Small vision model by Bartowski. Device test failed due to biased VLM output.
 CIFAR10 小 CNN	Small CIFAR10 CNN
 CLIP + G2D 已就绪	CLIP + G2D ready
 CLIP / 分类	CLIP / Classification
@@ -43,8 +48,13 @@ GGUF 导入失败；原文件未被覆盖	GGUF import failed. Original file unch
 Gemma3 手机质量基线，Q4 量化更稳。	Mobile Gemma3 baseline with stable Q4 quantization.
 Gemma3 超轻文本入口，适合先验证加载和对话链路。	Tiny Gemma3 for testing loading and chat.
 GitCode 已校验 · 直装待 LFS	GitCode verified · LFS pending
+Harzva 从固定上游 revision 转换并发布到 Hugging Face 与 GitCode；Hugging Face 固定 revision 已支持 MobileCore 应用内空间预检、断点续传、bytes/SHA-256 校验与原子安装，GitCode LFS 仍非直装来源。	Harzva converted a pinned revision for Hugging Face and GitCode. MobileCore supports storage checks, resume, size and SHA-256 verification and atomic installation from Hugging Face. GitCode LFS cannot install directly.
 Harzva 转换	Converted by Harzva
 Hugging Face 已校验 · 提供固定直链	Hugging Face verified · Pinned link
+HuggingFaceTB 发布的文本 GGUF，模型卡注明 ngxson 转换；尚无本项目运行验证。	Text GGUF by HuggingFaceTB, conversion credited to ngxson. Untested here.
+LiquidAI 官方 1.2B 文本 GGUF；自定义许可证待审，尚无本项目运行验证。	Official LiquidAI 1.2B text GGUF. Custom license under review. Untested in this project.
+LiquidAI 官方 350M 文本 GGUF；自定义许可证待审，尚无本项目运行验证。	Official LiquidAI 350M text GGUF. Custom license under review. Untested in this project.
+LiquidAI 官方 700M 文本 GGUF；自定义许可证待审，尚无本项目运行验证。	Official LiquidAI 700M text GGUF. Custom license under review. Untested in this project.
 MB · 约	MB · About
 MB，当前约	MB, available: about
 MNIST 小 CNN	Small MNIST CNN
@@ -75,6 +85,13 @@ P95 延迟	P95 latency
 PaddleOCR 小模型	Small PaddleOCR
 Peak memory	Peak memory
 Playground 负责模型来源、转换者、许可、SHA-256 与证据；MobileCore 负责本机发现、加载与跑分。	Playground tracks sources, converters, licenses, SHA-256 and evidence. MobileCore finds, loads and benchmarks models locally.
+Qwen 原始模型；unsloth 转换 GGUF 候选；仅锁定公开来源与 LFS 元数据，尚未完成 MobileCore 运行验证。	Qwen GGUF by unsloth. Public source and LFS metadata pinned. Untested in MobileCore.
+Qwen 官方 1.5B 代码模型；固定 GGUF 通过主机与 Android AVD 文本冒烟（各 3/3）、加载和卸载；非真机性能或任务质量验证。	Official Qwen 1.5B code. Pinned GGUF passed loading, unloading and text checks (3/3 each) on host and Android AVD. Device performance and quality untested.
+Qwen 官方 1.5B 对话模型；固定 GGUF 通过主机与 Android AVD 文本冒烟（各 3/3）、加载和卸载；非真机性能或任务质量验证。	Official Qwen 1.5B chat. Pinned GGUF passed loading, unloading and text checks (3/3 each) on host and Android AVD. Device performance and quality untested.
+Qwen 官方 GGUF 候选；仅锁定公开来源与 LFS 元数据，尚未完成 MobileCore 运行验证。	Official Qwen GGUF. Public source and LFS metadata pinned. Untested in MobileCore.
+Qwen 官方 GGUF 候选；仅锁定公开来源与 LFS 元数据，尚未完成 MobileCore 运行验证。自定义许可证审核待定。	Official Qwen GGUF. Public source and LFS metadata pinned. Untested in MobileCore. License review pending.
+Qwen 官方 GGUF，MobileCore 标准文本跑分基线。	Official Qwen GGUF for the standard MobileCore text benchmark.
+Qwen 官方代码模型；固定 GGUF 通过主机与 Android AVD 文本冒烟（各 3/3）、加载和卸载；非真机性能或任务质量验证。	Official Qwen code. Pinned GGUF passed loading, unloading and text checks (3/3 each) on host and Android AVD. Device performance and quality untested.
 Qwen2.5 0.5B · TuiMa 标准模型	Qwen2.5 0.5B · TuiMa standard model
 Qwen2.5 0.5B · 约 469 MB	Qwen2.5 0.5B · About 469 MB
 Qwen2.5 0.5B 标准模型	Standard Qwen2.5 0.5B
@@ -83,6 +100,7 @@ Router P50 latency	Router P50 latency
 TFLite 更适合手写数字，不强行走 CLIP	TFLite for handwritten digits without CLIP
 TFLite 直接分类，适合本机图像快测	Fast local classification with TFLite
 TODAY ON DEVICE	TODAY ON DEVICE
+TheBloke 转换的 TinyLlama 1.1B 对话 GGUF；已锁定来源，尚无本项目运行验证。	TinyLlama 1.1B chat GGUF by TheBloke. Source pinned. Untested here.
 Transformer OCR，后续做文档图片评测	Transformer OCR for future document tests
 TuiMa · 标准分	TuiMa · Standard score
 TuiMa 成绩卡	TuiMa scorecard
@@ -92,11 +110,16 @@ TuiMa 跑分失败	TuiMa test failed
 TuiMa 跑分失败，请稍后重试。	TuiMa test failed. Retry later.
 TuiMa 跑分正在运行	TuiMa benchmark running
 TuiMa，标准分	TuiMa, standard score
+Unsloth 超轻 Gemma 转换；本地文件可解析，但尚无真实加载和生成证据。	Tiny Gemma by Unsloth. File parsed locally. Loading and generation unverified.
+Unsloth 转换的 Gemma 文本基线；可索引，权重镜像暂被许可门禁阻止。	Gemma text baseline by Unsloth. Indexing allowed, weight mirroring blocked pending license clearance.
 YOLO 实例分割	YOLO instance segmentation
 YOLO 目标检测	YOLO object detection
 YOLO、CLIP 与小型 VLM	YOLO, CLIP and small VLMs
 cURL 已复制	cURL copied
 cifar10 TFLite 小 CNN	Small CIFAR10 TFLite CNN
+ggml-org 提供的 500M 图文 GGUF，包含同版本 Q8_0 视觉投影；尚无本项目运行验证。	500M vision GGUF by ggml-org with matching Q8_0 projector. Untested here.
+ggml-org 的 SmolVLM 双文件包；主机与 Android AVD 均通过文本及红绿蓝色块图像冒烟（各 6/6），非真实场景视觉质量或真机验证。	Two-file SmolVLM by ggml-org. Text and RGB patch tests passed on host and Android AVD (6/6 each). Real photos and devices untested.
+ggml-org 第三方 Omni 转换；当前只有清单，尚未下载、校验或加载。	Omni by ggml-org. Manifest only. No download, verification or loading yet.
 mmproj 与主模型不兼容。	mmproj incompatible with main model.
 mmproj 视觉投影	mmproj vision projector
 mnist TFLite 小 CNN	Small MNIST TFLite CNN
@@ -420,6 +443,7 @@ tok/s · 首字	tok/s · First token
 已手动释放 CLIP 会话；模型文件和照片索引仍保留。	CLIP released manually. Files and photo index retained.
 已提交	submitted
 已收录 · 暂不可发布	Listed · Not ready for release
+已收录 · 未实测	Listed · Untested
 已暂停	Paused
 已暂停，可继续	Paused. Ready to resume
 已有 GGUF 主模型，但缺少匹配的 mmproj 视觉投影文件。	GGUF present. Matching mmproj missing.
@@ -685,6 +709,7 @@ tok/s · 首字	tok/s · First token
 来源仓已发布 · 可直接下载	Repository published · Direct download
 来源仓已发布 · 暂未开放直装	Repository published · Direct installation unavailable
 来源声明，未做法律审查	Source declaration, no legal review
+来源已锁定	Source pinned
 查看 Hugging Face 来源	View on Hugging Face
 查看 Playground 项目	View Playground project
 查看五维结果  →	View five metrics →
@@ -781,6 +806,7 @@ tok/s · 首字	tok/s · First token
 模型站	Model hub
 模型运行中	Model running
 模式	Mode
+模拟器实测	Emulator tested
 次	runs
 次 ·	runs ·
 次端侧推理 ·	local inferences ·
@@ -995,6 +1021,7 @@ tok/s · 首字	tok/s · First token
 视觉识别	Image recognition
 计分	Scoring
 记录状态	Record status
+许可阻止镜像	Mirroring blocked by license
 许可：	License:
 论文	Paper
 设备存储已使用	Storage used
@@ -1028,6 +1055,7 @@ tok/s · 首字	tok/s · First token
 请选择另一条成绩	Choose a different score
 请选择图片。OCR 引擎接入后，这里会显示识别文本和耗时。	Select an image. With OCR enabled, text and elapsed time appear here.
 读取本机跑分榜	Local leaderboard
+质量未通过	Quality check failed
 跑分	Benchmark
 跑分与模型推理默认在手机内完成	Benchmarks and inference run on your phone by default
 跑分完成	Test complete

@@ -1,5 +1,6 @@
 package ai.mobilecore.ui
 
+import ai.mobilecore.UiLanguage
 import ai.mobilecore.uiText
 
 import org.json.JSONArray
@@ -144,7 +145,11 @@ object ResultsScreenPresenter {
         }
         return ResultInsight(
             rating = rating,
-            summary = "${strongestDimension.label}$strengthDescription，${weakest.label}${uiText("是当前主要瓶颈。")}",
+            summary = if (UiLanguage.code == "zh") {
+                "${strongestDimension.label}$strengthDescription，${weakest.label}${uiText("是当前主要瓶颈。")}"
+            } else {
+                "${strongestDimension.label} — $strengthDescription. ${weakest.label} ${uiText("是当前主要瓶颈。")}"
+            },
             strongest = strongest,
             bottleneck = weakest.label,
             recommendation = recommendation,

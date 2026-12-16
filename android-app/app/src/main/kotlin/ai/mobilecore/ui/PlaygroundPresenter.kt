@@ -233,7 +233,7 @@ object PlaygroundPresenter {
             metadata = metadata,
             originLabel = uiText(entry.origin.displayLabel),
             attributionLabel = attribution,
-            validationLabel = entry.validationLabel,
+            validationLabel = uiText(entry.validationLabel),
             validationPassed = validationPassed,
             localStatusLabel = status.first,
             localStatusDetail = status.second,

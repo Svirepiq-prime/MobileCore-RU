@@ -2188,7 +2188,7 @@ class MainActivity : Activity() {
             addView(space(8))
             addView(label("${model.attributionLabel} · ${entry.source.license} · ${entry.source.revision.take(8)}", 11.2f, Palette.muted, Typeface.NORMAL).apply { maxLines = 3 })
             addView(space(7))
-            addView(label(entry.summary, 11.8f, tint(Palette.ink, 0.72f), Typeface.NORMAL).apply {
+            addView(label(uiText(entry.summary), 11.8f, tint(Palette.ink, 0.72f), Typeface.NORMAL).apply {
                 maxLines = 4
                 setLineSpacing(dp(2).toFloat(), 1f)
             })

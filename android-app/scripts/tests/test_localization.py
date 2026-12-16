@@ -1,3 +1,4 @@
+import json
 import re
 import unittest
 from pathlib import Path
@@ -27,3 +28,11 @@ class LocalizationTest(unittest.TestCase):
             self.assertFalse(keys - ru.keys(), (path, keys - ru.keys()))
         self.assertEqual("Язык интерфейса", ru["界面语言"])
         self.assertEqual("Language", en["界面语言"])
+
+    def test_playground_display_fields(self):
+        entries = json.loads((MAIN / "assets/mobile-model-playground/catalog-v1.json").read_text())["entries"]
+        for code in ("ru", "en"):
+            catalog = self.catalog(code)
+            for entry in entries:
+                for field in ("summary", "validation_label", "origin_label"):
+                    self.assertIn(entry[field], catalog)
