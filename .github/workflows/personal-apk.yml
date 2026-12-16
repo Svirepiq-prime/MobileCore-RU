@@ -26,7 +26,7 @@ jobs:
           cache: gradle
       - run: python3 -m unittest discover -s scripts/tests
       - run: ./scripts/bootstrap-llama.sh
-      - run: ./gradlew --no-daemon testDebugUnitTest assembleRelease -Pmobilecore.debugSignedRelease=true
+      - run: ./gradlew --no-daemon --max-workers=2 -Dorg.gradle.jvmargs=-Xmx3g -Pkotlin.compiler.execution.strategy=in-process testDebugUnitTest assembleRelease -Pmobilecore.debugSignedRelease=true
       - name: Verify signature and generate checksum
         run: |
           cp app/build/outputs/apk/release/app-release.apk MobileCore-RU-arm64.apk
