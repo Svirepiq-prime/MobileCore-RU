@@ -1,5 +1,7 @@
 package ai.mobilecore.service
 
+import ai.mobilecore.uiText
+
 import ai.mobilecore.network.LocalApiServer
 import ai.mobilecore.runtime.MockRuntimeBackend
 import ai.mobilecore.runtime.ModelManager
@@ -34,7 +36,7 @@ class MobileCoreService : Service() {
     override fun onCreate() {
         super.onCreate()
         ensureNotificationChannel()
-        promoteToForeground("MobileCore local API 启动中")
+        promoteToForeground(uiText("MobileCore local API 启动中"))
 
         backend = MockRuntimeBackend(applicationContext)
         modelManager = ModelManager(backend, applicationContext)
@@ -56,14 +58,14 @@ class MobileCoreService : Service() {
         }
 
         startWakeLock()
-        updateNotification("MobileCore API 可达：127.0.0.1:8080/v1")
+        updateNotification(uiText("MobileCore API 可达：127.0.0.1:8080/v1"))
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         // Reassert foreground state before any model work on every delivery.
         // This also acknowledges a foreground-start obligation if another
         // entry point uses startForegroundService() in the future.
-        promoteToForeground("MobileCore API 可达：127.0.0.1:8080/v1")
+        promoteToForeground(uiText("MobileCore API 可达：127.0.0.1:8080/v1"))
 
         val requestedModelPath = intent?.getStringExtra("modelPath")
         val loadFirstModel = intent?.getBooleanExtra("loadFirstModel", false) == true
@@ -81,9 +83,9 @@ class MobileCoreService : Service() {
             val result = server.loadModelFromService(java.io.File(modelPath), LoadOptions())
             updateNotification(
                 if (result.ok) {
-                    "Model loaded: ${result.modelId}"
+                    "${uiText("模型已加载")}: ${result.modelId}"
                 } else {
-                    "Model load failed: ${result.modelId}"
+                    "${uiText("模型加载失败")}: ${result.modelId}"
                 }
             )
             broadcastModelLoadState(
@@ -131,7 +133,7 @@ class MobileCoreService : Service() {
                     "MobileCore Service",
                     NotificationManager.IMPORTANCE_LOW
                 ).apply {
-                    description = "MobileCore local API 与模型推理服务"
+                    description = uiText("MobileCore local API 与模型推理服务")
                 }
                 notificationManager.createNotificationChannel(channel)
             }

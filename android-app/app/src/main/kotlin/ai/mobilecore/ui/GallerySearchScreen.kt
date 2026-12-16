@@ -1,5 +1,8 @@
 package ai.mobilecore.ui
 
+import ai.mobilecore.UiLanguage
+import ai.mobilecore.uiText
+
 import android.content.Context
 import android.content.res.ColorStateList
 import android.graphics.Color
@@ -82,21 +85,21 @@ class GallerySearchScreen(context: Context) : LinearLayout(context) {
         orientation = LinearLayout.VERTICAL
 
         addView(TextView(context).apply {
-            text = "本地视觉搜索"
+            text = uiText("本地视觉搜索")
             textSize = 12f
             setTextColor(Palette.mintDark)
             setTypeface(typeface, Typeface.BOLD)
             letterSpacing = 0.08f
         })
         addView(TextView(context).apply {
-            text = "一句话，搜索本地相册"
+            text = uiText("一句话，搜索本地相册")
             textSize = 27f
             setTextColor(Palette.deepInk)
             setTypeface(typeface, Typeface.BOLD)
             setPadding(0, dp(5), 0, dp(7))
         })
         addView(TextView(context).apply {
-            text = "当前由 CLIP 在本机按余弦相似度召回；G2D 小模型复核将在后续版本启用。"
+            text = uiText("当前由 CLIP 在本机按余弦相似度召回；G2D 小模型复核将在后续版本启用。")
             textSize = 14f
             setTextColor(Palette.ink)
             setLineSpacing(0f, 1.18f)
@@ -133,7 +136,7 @@ class GallerySearchScreen(context: Context) : LinearLayout(context) {
         }
         heading.addView(IconBadgeView(
             context,
-            if (status.eyebrow.startsWith("相册")) "image" else "chip",
+            if (status.eyebrow.startsWith(uiText("相册"))) "image" else "chip",
             if (status.isSuccess) Palette.mintDark else Palette.blue,
         ), LinearLayout.LayoutParams(dp(38), dp(38)))
         heading.addView(LinearLayout(context).apply {
@@ -171,7 +174,7 @@ class GallerySearchScreen(context: Context) : LinearLayout(context) {
                 progressTintList = ColorStateList.valueOf(Palette.mintDark)
                 indeterminateTintList = ColorStateList.valueOf(Palette.mintDark)
                 progressBackgroundTintList = ColorStateList.valueOf(Palette.stroke)
-                contentDescription = status.progressPercent?.let { "进度 $it%" } ?: "正在处理"
+                contentDescription = status.progressPercent?.let { "${uiText("进度")} $it%" } ?: uiText("正在处理")
             }, LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT,
                 dp(8),
@@ -220,9 +223,9 @@ class GallerySearchScreen(context: Context) : LinearLayout(context) {
         actions: GallerySearchActions,
     ): View = LinearLayout(context).apply {
         orientation = LinearLayout.VERTICAL
-        addView(sectionEyebrow("自然语言检索"))
+        addView(sectionEyebrow(uiText("自然语言检索")))
         addView(TextView(context).apply {
-            text = "你想找什么？"
+            text = uiText("你想找什么？")
             textSize = 21f
             setTextColor(Palette.deepInk)
             setTypeface(typeface, Typeface.BOLD)
@@ -251,7 +254,7 @@ class GallerySearchScreen(context: Context) : LinearLayout(context) {
                 radiusDp = 13f,
             )
             setPadding(dp(15), 0, dp(15), 0)
-            contentDescription = "照片搜索描述"
+            contentDescription = uiText("照片搜索描述")
             setOnEditorActionListener { _, actionId, _ ->
                 if (
                     actionId == EditorInfo.IME_ACTION_SEARCH &&
@@ -292,7 +295,7 @@ class GallerySearchScreen(context: Context) : LinearLayout(context) {
 
         if (model.query.isNotBlank()) {
             addView(TextView(context).apply {
-                text = "清除搜索"
+                text = uiText("清除搜索")
                 textSize = 13f
                 setTextColor(Palette.blue)
                 gravity = Gravity.CENTER
@@ -320,7 +323,7 @@ class GallerySearchScreen(context: Context) : LinearLayout(context) {
         thumbnailBinder: GalleryThumbnailBinder?,
     ): View = LinearLayout(context).apply {
         orientation = LinearLayout.VERTICAL
-        addView(sectionEyebrow(if (model.results.isEmpty()) "搜索结果" else "本机召回"))
+        addView(sectionEyebrow(if (model.results.isEmpty()) uiText("搜索结果") else uiText("本机召回")))
         addView(TextView(context).apply {
             text = model.resultTitle
             textSize = 21f
@@ -339,7 +342,7 @@ class GallerySearchScreen(context: Context) : LinearLayout(context) {
             addView(ProgressBar(context).apply {
                 isIndeterminate = true
                 indeterminateTintList = ColorStateList.valueOf(Palette.mintDark)
-                contentDescription = "正在搜索本机照片"
+                contentDescription = uiText("正在搜索本机照片")
             }, LinearLayout.LayoutParams(dp(42), dp(42)).apply {
                 gravity = Gravity.CENTER_HORIZONTAL
                 topMargin = dp(16)
@@ -373,7 +376,7 @@ class GallerySearchScreen(context: Context) : LinearLayout(context) {
                 ViewGroup.LayoutParams.WRAP_CONTENT,
             ))
             addView(TextView(context).apply {
-                text = "CLIP 直出表示按余弦相似度排序，不代表通过校准阈值；只有标记为 G2D 复核的结果才经过小模型判别。"
+                text = uiText("CLIP 直出表示按余弦相似度排序，不代表通过校准阈值；只有标记为 G2D 复核的结果才经过小模型判别。")
                 textSize = 12f
                 setTextColor(Palette.muted)
                 setLineSpacing(0f, 1.16f)
@@ -390,7 +393,7 @@ class GallerySearchScreen(context: Context) : LinearLayout(context) {
         orientation = LinearLayout.VERTICAL
         isClickable = true
         isFocusable = true
-        contentDescription = "第 ${result.rank} 个结果，${result.title}，${result.scoreLabel}，${result.sourceLabel}"
+        contentDescription = "${uiText("第")} ${result.rank} ${uiText("个结果，")}${UiLanguage.space}${result.title}，${result.scoreLabel}，${result.sourceLabel}"
         background = rounded(Palette.surface, Palette.stroke, 13f)
         setPadding(dp(8), dp(8), dp(8), dp(11))
         setOnClickListener { actions.openGalleryResult(result.mediaId, result.contentUri) }
@@ -402,7 +405,7 @@ class GallerySearchScreen(context: Context) : LinearLayout(context) {
                 10f,
             )
             addView(TextView(context).apply {
-                text = "照片 ${result.rank}"
+                text = "${uiText("照片")} ${result.rank}"
                 textSize = 13f
                 setTextColor(Palette.muted)
                 gravity = Gravity.CENTER

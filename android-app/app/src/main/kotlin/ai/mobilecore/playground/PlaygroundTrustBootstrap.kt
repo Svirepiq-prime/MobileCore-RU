@@ -87,6 +87,7 @@ internal object PlaygroundProcessTrustBootstrap {
 class MobileCoreApplication : Application() {
     override fun onCreate() {
         super.onCreate()
+        ai.mobilecore.UiLanguage.load(this)
         PlaygroundProcessTrustBootstrap.start(this)
     }
 }

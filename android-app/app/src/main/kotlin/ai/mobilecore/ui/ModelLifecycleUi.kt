@@ -1,5 +1,7 @@
 package ai.mobilecore.ui
 
+import ai.mobilecore.uiText
+
 /**
  * User-facing lifecycle for a local model. Downloading and loading are deliberately separate:
  * a file on disk is not advertised as an active runtime model until the runtime confirms it.
@@ -55,33 +57,33 @@ object ModelLifecyclePresenter {
         }
         return when (phase) {
             ModelLifecyclePhase.NOT_DOWNLOADED -> ModelLifecycleUiModel(
-                phase, "未下载", "模型文件尚未保存在本机", "下载", true, ModelLifecycleTone.NEUTRAL,
+                phase, uiText("未下载"), uiText("模型文件尚未保存在本机"), uiText("下载"), true, ModelLifecycleTone.NEUTRAL,
             )
             ModelLifecyclePhase.DOWNLOADING -> ModelLifecycleUiModel(
                 phase,
-                "下载中 ${progressPercent.coerceIn(0, 100)}%",
-                "正在写入应用模型库",
-                "暂停",
+                "${uiText("下载中")} ${progressPercent.coerceIn(0, 100)}%",
+                uiText("正在写入应用模型库"),
+                uiText("暂停"),
                 true,
                 ModelLifecycleTone.PROGRESS,
             )
             ModelLifecyclePhase.PAUSED -> ModelLifecycleUiModel(
-                phase, "已暂停", "下载进度已保留", "继续", true, ModelLifecycleTone.WARNING,
+                phase, uiText("已暂停"), uiText("下载进度已保留"), uiText("继续"), true, ModelLifecycleTone.WARNING,
             )
             ModelLifecyclePhase.DOWNLOADED -> ModelLifecycleUiModel(
-                phase, "已下载", "文件已在本机，尚未加载到内存", "加载", true, ModelLifecycleTone.READY,
+                phase, uiText("已下载"), uiText("文件已在本机，尚未加载到内存"), uiText("加载"), true, ModelLifecycleTone.READY,
             )
             ModelLifecyclePhase.LOADING -> ModelLifecycleUiModel(
-                phase, "加载中", "运行时正在校验并映射模型", "加载中", false, ModelLifecycleTone.PROGRESS,
+                phase, uiText("加载中"), uiText("运行时正在校验并映射模型"), uiText("加载中"), false, ModelLifecycleTone.PROGRESS,
             )
             ModelLifecyclePhase.LOADED -> ModelLifecycleUiModel(
-                phase, "已加载", "模型正在本机运行时中使用", "使用中", false, ModelLifecycleTone.ACTIVE,
+                phase, uiText("已加载"), uiText("模型正在本机运行时中使用"), uiText("使用中"), false, ModelLifecycleTone.ACTIVE,
             )
             ModelLifecyclePhase.DOWNLOAD_FAILED -> ModelLifecycleUiModel(
-                phase, "下载失败", "未获得完整模型文件", "重新下载", true, ModelLifecycleTone.ERROR,
+                phase, uiText("下载失败"), uiText("未获得完整模型文件"), uiText("重新下载"), true, ModelLifecycleTone.ERROR,
             )
             ModelLifecyclePhase.LOAD_FAILED -> ModelLifecycleUiModel(
-                phase, "加载失败", "文件已下载，但运行时未能加载", "重试加载", true, ModelLifecycleTone.ERROR,
+                phase, uiText("加载失败"), uiText("文件已下载，但运行时未能加载"), uiText("重试加载"), true, ModelLifecycleTone.ERROR,
             )
         }
     }

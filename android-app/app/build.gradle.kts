@@ -37,7 +37,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.mobilecore.app"
+        applicationId = "com.mobilecore.app.personal.ru"
         minSdk = 26
         targetSdk = 35
         versionCode = 13

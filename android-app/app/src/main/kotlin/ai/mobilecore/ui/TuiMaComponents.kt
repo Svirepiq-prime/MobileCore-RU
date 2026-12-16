@@ -1,5 +1,7 @@
 package ai.mobilecore.ui
 
+import ai.mobilecore.uiText
+
 import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Color
@@ -51,7 +53,7 @@ class TuiMaCircularProgressView(context: Context) : View(context) {
     var progress: Int = 0
         set(value) {
             field = value.coerceIn(0, 100)
-            contentDescription = "跑分总进度 ${field}%"
+            contentDescription = "${uiText("跑分总进度")} ${field}%"
             invalidate()
         }
 
@@ -68,11 +70,11 @@ class TuiMaCircularProgressView(context: Context) : View(context) {
 }
 
 fun formatRemainingDuration(milliseconds: Long?): String {
-    if (milliseconds == null || milliseconds <= 0L) return "正在估算"
+    if (milliseconds == null || milliseconds <= 0L) return uiText("正在估算")
     val seconds = (milliseconds + 999L) / 1000L
     return when {
-        seconds < 60L -> "约 ${seconds} 秒"
-        else -> "约 ${seconds / 60L} 分 ${seconds % 60L} 秒"
+        seconds < 60L -> "${uiText("约")} ${seconds} ${uiText("秒")}"
+        else -> "${uiText("约")} ${seconds / 60L} ${uiText("分钟")} ${seconds % 60L} ${uiText("秒")}"
     }
 }
 

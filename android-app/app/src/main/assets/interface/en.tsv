@@ -1,0 +1,1151 @@
+% · 完成后即可离线搜索	% · Offline search available when ready
+% · 最高温度	% · Peak temperature
+0.8B 小模型（可选）	Small 0.8B model (optional)
+1/5 设备检查	1/5 Device check
+1θ/2θ 保留为论文规则基线；Agentic 路由只能从已注册的 CLIP、VLM 与候选验证工具中选择。	1θ/2θ follow the paper. Agentic routing selects only registered CLIP, VLM and candidate verification tools.
+2/5 加载模型	2/5 Load model
+3 次 · 可入榜	3 runs · Ranked
+3/5 模型预热	3/5 Warm-up
+4/5 散热等待	4/5 Cooling
+4/5 正式计分	4/5 Scoring
+5/5 生成结果	5/5 Results
+API 请求失败	API request failed
+Agent 调度审计	Agent audit
+CIFAR10 小 CNN	Small CIFAR10 CNN
+CLIP + G2D 已就绪	CLIP + G2D ready
+CLIP / 分类	CLIP / Classification
+CLIP 双编码器	CLIP dual encoder
+CLIP 图像/文本编码器或 tokenizer ABI 不兼容。	Incompatible CLIP image/text encoder or tokenizer ABI.
+CLIP 图文检索	CLIP image search
+CLIP 已就绪，但缺少 CIFAR10 文本 embedding sidecar。	CLIP ready. CIFAR10 text embedding file missing.
+CLIP 搜索模型尚未就绪。	CLIP search model not ready.
+CLIP 文件仍在本机	CLIP files retained
+CLIP 无法在当前可用内存预算内加载，请释放其他模型后重试。	Not enough RAM for CLIP. Unload other models and retry.
+CLIP 本地召回 · G2D 复核待接入	Local CLIP search · G2D review pending
+CLIP 检索已就绪	CLIP search ready
+CLIP 模型已变化，请重新建立本机照片索引。	CLIP changed. Rebuild the photo index.
+CLIP 模型已变化，请重新建立本机索引。	CLIP changed. Rebuild the index.
+CLIP 模型文件已更新，请重新准备并建立照片索引。	CLIP updated. Prepare the model and rebuild the photo index.
+CLIP 直出	Direct CLIP
+CLIP 直出表示按余弦相似度排序，不代表通过校准阈值；只有标记为 G2D 复核的结果才经过小模型判别。	CLIP ranks by cosine similarity without a calibrated threshold. Only G2D results were checked by a small model.
+CLIP 返回了不兼容的向量，请检查模型配对。	Incompatible CLIP vectors. Check the model pair.
+CLIP、CIFAR10、MNIST 分开验收	Separate CLIP, CIFAR10 and MNIST tests
+CLIP、独立生成器、候选验证器三路调度	CLIP, generator or candidate verifier
+CPU 核心	CPU cores
+FAIL CLOSED	FAIL CLOSED
+G2D 复核	G2D review
+G2D 端侧验证	On-device G2D test
+G2D 端侧验证进度	G2D validation progress
+GGUF 主模型	Main GGUF
+GGUF 主模型 + mmproj	Main GGUF + mmproj
+GGUF 主模型与 mmproj 文件已配对；架构和投影维度仍需运行诊断确认。	GGUF and mmproj paired. Run diagnostics to verify architecture and dimensions.
+GGUF 导入失败；原文件未被覆盖	GGUF import failed. Original file unchanged.
+Gemma3 手机质量基线，Q4 量化更稳。	Mobile Gemma3 baseline with stable Q4 quantization.
+Gemma3 超轻文本入口，适合先验证加载和对话链路。	Tiny Gemma3 for testing loading and chat.
+GitCode 已校验 · 直装待 LFS	GitCode verified · LFS pending
+Harzva 转换	Converted by Harzva
+Hugging Face 已校验 · 提供固定直链	Hugging Face verified · Pinned link
+MB · 约	MB · About
+MB，当前约	MB, available: about
+MNIST 小 CNN	Small MNIST CNN
+MNN-Diffusion / SD1.5 资源包	MNN-Diffusion / SD1.5 package
+MNN（执行链路待接入）	MNN (execution pending)
+MobileCore API 可达：127.0.0.1:8080/v1	MobileCore API available at 127.0.0.1:8080/v1
+MobileCore local API 与模型推理服务	MobileCore local API and inference
+MobileCore local API 启动中	Starting MobileCore local API
+MobileCore 不上传照片、查询或索引	MobileCore never uploads photos, queries or the index
+MobileCore 只负责本地推理	MobileCore only runs local inference
+ModelScope / HuggingFace 下载队列	ModelScope / HuggingFace downloads
+ModelScope 暂不可用：	ModelScope unavailable:
+OCR 与轻量视觉探针	OCR and lightweight vision tests
+OCR 完成	OCR complete
+OCR 引擎未安装	OCR engine missing
+OCR 引擎未安装。建议先接 RapidOCR / PP-OCR（ONNX Runtime Mobile）。	OCR engine missing. Try RapidOCR / PP-OCR (ONNX Runtime Mobile).
+OCR 暂不可用，请稍后重试。	OCR unavailable. Retry later.
+OCR 模型	OCR model
+OCR 模型保持独立，不混入 LLM 目录	OCR models are stored separately from LLMs
+ONNX Runtime Mobile，适合首个 Android OCR demo	ONNX Runtime Mobile for Android OCR demos
+ONNX image/text encoder，适合 CIFAR10 演示	ONNX image/text encoder for CIFAR10 demos
+Omni 安装	Omni installation
+Omni 授权、预检与双 artifact 管理	Omni consent, checks and paired files
+Oxford-Pets 五种策略实测	Five strategies on Oxford-Pets
+Oxford-Pets（官方 test.txt）	Oxford-Pets (official test.txt)
+P50 延迟	P50 latency
+P95 延迟	P95 latency
+PaddleOCR 小模型	Small PaddleOCR
+Peak memory	Peak memory
+Playground 负责模型来源、转换者、许可、SHA-256 与证据；MobileCore 负责本机发现、加载与跑分。	Playground tracks sources, converters, licenses, SHA-256 and evidence. MobileCore finds, loads and benchmarks models locally.
+Qwen2.5 0.5B · TuiMa 标准模型	Qwen2.5 0.5B · TuiMa standard model
+Qwen2.5 0.5B · 约 469 MB	Qwen2.5 0.5B · About 469 MB
+Qwen2.5 0.5B 标准模型	Standard Qwen2.5 0.5B
+Qwen2.5-Omni-3B 固定双 artifact 生命周期	Qwen2.5-Omni-3B paired file management
+Router P50 latency	Router P50 latency
+TFLite 更适合手写数字，不强行走 CLIP	TFLite for handwritten digits without CLIP
+TFLite 直接分类，适合本机图像快测	Fast local classification with TFLite
+TODAY ON DEVICE	TODAY ON DEVICE
+Transformer OCR，后续做文档图片评测	Transformer OCR for future document tests
+TuiMa · 标准分	TuiMa · Standard score
+TuiMa 成绩卡	TuiMa scorecard
+TuiMa 推嘛	TuiMa
+TuiMa 端侧 AI 控制台，标准模型	TuiMa on-device AI, standard model:
+TuiMa 跑分失败	TuiMa test failed
+TuiMa 跑分失败，请稍后重试。	TuiMa test failed. Retry later.
+TuiMa 跑分正在运行	TuiMa benchmark running
+TuiMa，标准分	TuiMa, standard score
+YOLO 实例分割	YOLO instance segmentation
+YOLO 目标检测	YOLO object detection
+YOLO、CLIP 与小型 VLM	YOLO, CLIP and small VLMs
+cURL 已复制	cURL copied
+cifar10 TFLite 小 CNN	Small CIFAR10 TFLite CNN
+mmproj 与主模型不兼容。	mmproj incompatible with main model.
+mmproj 视觉投影	mmproj vision projector
+mnist TFLite 小 CNN	Small MNIST TFLite CNN
+ms · 总耗时	ms · Total
+tok/s · 首字	tok/s · First token
+· G2D 复核未启用	· G2D review disabled
+· 可用	· Available
+· 复核：	· Review:
+· 官方 GGUF	· Official GGUF
+· 已完成	· Completed
+· 已跳过	· Skipped
+· 搜到	· Found
+· 文本：	· Text:
+· 标准分	· Standard score
+· 置信度	· Confidence
+· 评分	· Score
+· 质量未通过	· Quality check failed
+· 身份已验证：	· Verified:
+· 身份未验证：用户导入的 CLIP 兼容模型	· Unverified user-imported CLIP model
+· 转换者	· Converted by
+· 较	· vs
+· 预计内存	· Estimated RAM
+· 首推	· Top pick
+”返回余弦相似度最高的	” · Best cosine matches:
+✓ 本机完成 · 原始内容不上传	✓ On device · Raw data stays local
+、临时文件与校验记录。	, temporary files and verification records.
+。点击查看详情	. Tap for details
+一句话，搜索本地相册	Find photos with a sentence
+一般	Average
+上一 CLIP 会话未能安全释放；为避免双会话，请完全重启应用后重试。	Could not release CLIP safely. Restart the app to avoid duplicate sessions.
+上一 CLIP 会话释放	Previous CLIP session release
+上传本机榜记录	Upload local scores
+上次	Previous
+上游	Upstream
+上游官方	Official upstream
+下载	Download
+下载中	Downloading
+下载中 ·	Downloading ·
+下载到应用模型库，完成后可直接加载。	Download to the app library, then load directly.
+下载前必须单独确认	Explicit consent required before downloading
+下载失败	Download failed
+下载失败 · 可续传	Download failed · Resumable
+下载已暂停	Download paused
+下载并校验	Download and verify
+下载文件与清单字节数或 SHA-256 不一致，临时文件已清理	Size or SHA-256 mismatch. Temporary files cleared.
+下载文件过小，可能不是 GGUF 模型	File too small for a GGUF model
+下载服务暂不可用	Download service unavailable
+下载未完成，请检查网络后重试。	Download incomplete. Check network and retry.
+下载标准模型	Download standard model
+下载标准模型 · 469 MB	Download model · 469 MB
+下载正在进行中	Download in progress
+下载状态	Download status
+下载进度已保留	Download progress saved
+下载链接暂不可用	Download link unavailable
+不兼容	Incompatible
+不建议	Not recommended
+与上次相比	Compared with previous run
+与所选成绩相比	Compared with selection
+两个固定版本 artifact 正在写入应用私有目录，可随时取消。	Saving two pinned files to private storage. Cancel at any time.
+两次成绩对比	Compare two results
+个	items
+个 GGUF 文件 · 当前显示	GGUF files · Showing
+个 ·	items ·
+个仓库	repositories
+个候选	candidates
+个文件。此操作不会影响系统相册。	files. Your system gallery is unaffected.
+个模型包文件就绪，运行前仍需逐项诊断。	packages ready. Run diagnostics before use.
+个组件	components
+个结果，	of search,
+个视觉模型	vision models
+个视觉模型。	vision models.
+个通过展示门禁	eligible entries
+中端机可尝试，质量和体积比较均衡。	Balanced size and quality for midrange phones.
+临时下载文件已清理；再次安装仍需重新明确同意。	Temporary files cleared. A new installation requires fresh consent.
+为避免 CLIP 与 GGUF 同时占用内存，请先卸载或等待本地语言模型。	Unload the language model or wait to avoid keeping CLIP and GGUF in memory together.
+主 GGUF 正在运行；投影组件仅确认存在，尚未确认已加载或匹配清单 SHA-256	GGUF running. Projector present, loading and SHA-256 match unconfirmed.
+主模型	Main model
+主模型与 mmproj 均已验证；加载后才会公布图片和音频能力。	Model and mmproj verified. Image and audio support will appear after loading.
+主模型运行中 · 来源待校验	Main model running · Source unverified
+主要瓶颈	Main bottleneck
+五组准确率已汇总；缺失的性能指标仍保持“等待实测”。	Accuracy summarized for five groups. Missing metrics show “Awaiting test”.
+五维表现	Five metrics
+五路端侧对照	Five-way comparison
+产品	Product
+仅 Wi-Fi 下载需要有效 Wi-Fi 连接。	Wi-Fi required for download.
+仅 Wi-Fi 策略已启用，连接 Wi-Fi 后再检查。	Wi-Fi only. Connect to Wi-Fi and check again.
+仅提供转换配方	Conversion instructions only
+仅配方	Recipe only
+从 ModelScope 查找更多 GGUF，下载前自行核实来源	Find GGUF on ModelScope. Verify the source before downloading.
+从模型页下载，或从文件导入 GGUF	Download from Models or import a GGUF file
+任一文件未校验都不会公布多模态能力	Both files must be verified for multimodal support
+优先	Priority
+优秀	Excellent
+估算占用	Estimated RAM
+余弦	Cosine
+你想找什么？	What are you looking for?
+使用中	In use
+保持凉爽	Keep cool
+保持设备散热稳定；取消后保留已完成的诊断记录，不生成完整结论。	Keep cooling stable. Cancellation retains diagnostics without a final result.
+保留	Keep
+候选	Candidate
+偏吃紧	Tight fit
+偏好	Preference
+允许访问后建立本机索引	Allow access to build a local index
+先完成一次有效跑分	Complete a valid test first
+先完成相册索引与模型准备	Prepare the index and models first
+入门首选，体积小，适合第一次检测。	Small starter model for a first test.
+共享榜同步失败	Ranking sync failed
+共享榜已同步	Ranking synced
+共享榜已检查 ·	Shared ranking checked ·
+共享榜暂不可用	Shared ranking unavailable
+共享榜未同步	Ranking not synced
+共享榜状态已检查	Shared ranking checked
+共享榜配置状态	Shared leaderboard settings
+共享榜：	Shared ranking:
+关闭占用资源的应用后重新检测	Close demanding apps and check again
+具备榜单资格	Eligible for ranking
+兼容 OpenAI 格式，请求保留在本机。	OpenAI-compatible. Requests stay on device.
+内存	RAM
+内存：	RAM:
+内置目录解析失败，未展示任何未验证来源。	Built-in catalog unreadable. Unverified sources hidden.
+内置目录解析失败；为避免误导，社区模型不会被标记为已验证。	Catalog unreadable. Community models will remain unverified.
+再测一次	Run again
+准备 CLIP 后会校验并恢复已有索引；模型变化时必须重新建立。	CLIP will verify and restore the index. Rebuild if the model changed.
+准备 CLIP 图文编码器	Prepare CLIP image and text encoders
+准备加载 ModelScope 模型列表	Preparing ModelScope list
+准备就绪	Ready
+准备推荐	Finding recommendations
+准备搜索模型	Prepare search model
+准确率	Accuracy
+准确率只由正确样本数计算；Agent 不接收真值，非法工具调用会记录并回退到 2θ。不同样本范围不计算提升，缺失指标一律显示“等待实测”。	Accuracy uses correct answers. The agent cannot see labels. Invalid calls are logged and fall back to 2θ. Gains require matching samples. Missing metrics show “Awaiting test”.
+分	pts
+分享 Oxford-Pets G2D 报告	Share Oxford-Pets G2D report
+分享 TuiMa 成绩卡	Share TuiMa scorecard
+分享成绩	Share score
+分割	Segmentation
+分发状态	Distribution
+分类完成	Classification complete
+分类引擎...	classifier…
+分类暂不可用，请稍后重试。	Classification unavailable. Retry later.
+分类模型暂不可用。	classifier unavailable.
+分类需要模型	Classification requires a model
+分钟	min
+分，满分	points out of
+判别模型基线	Discriminative baseline
+到 MobileCore 私有目录。	to the private MobileCore folder.
+刷新推荐中...	Refreshing suggestions…
+刷新状态	Refresh
+前往跑分	Go to tests
+剩余约	About
+加载	Load
+加载中	Loading
+加载到本机运行时	Load locally
+加载多模态模型	Load multimodal model
+加载失败	Load failed
+加载模型	Load model
+加速	Acceleration
+千问2.5-0.5B-Instruct-GGUF	Qwen2.5-0.5B-Instruct-GGUF
+卸载	Uninstall
+卸载多模态模型	Remove multimodal model
+卸载并释放	Remove and free
+卸载未完成	Removal incomplete
+卸载本地多模态模型？	Remove local multimodal model?
+卸载模型	Uninstall model
+历史均速	Average speed
+历史峰值	Peak RAM
+历史记录	History
+压力	Stress
+压力模式	Stress test
+压力模式 · 用于观察持续性能，不参与榜单	Stress · Sustained performance, unranked
+压力模式（不入榜）	Stress (unranked)
+压力：持续运行，观察温度与性能衰减。	Continuous load to track heat and slowdowns.
+原子安装失败	Atomic installation failed
+参数更大但文件仍小，适合速度优先。	More parameters in a small file, optimized for speed.
+双层分数与性能解释	Scores and performance breakdown
+发布者是 ggml-org，不是 Qwen 官方 GGUF。许可标识为	Unofficial Qwen GGUF published by ggml-org. License:
+发布者：ggml-org（不是 Qwen 官方 GGUF）	Publisher: ggml-org (unofficial Qwen GGUF)
+发现同名但未经该清单验证的文件；不会覆盖或加载	Unverified file with same name. Loading and overwriting blocked.
+发现待验证的本机索引	Local index awaiting verification
+发送一条本机回复	Generate a local reply
+取消	Cancel
+取消下载	Cancel download
+取消安装	Cancel installation
+取消并保存进度	Cancel and save progress
+取消本次跑分	Cancel test
+取消本次跑分？	Cancel this test?
+取消校验	Cancel verification
+取消选择	Deselect
+取消验证	Cancel validation
+受限	Limited
+变化	Change
+只接受系统授权的 content:// 本地照片。	Only local content:// photos with system permission are accepted.
+只能比较相同设备、模型、后端、规格和模式	Device, model, backend, settings and mode must match
+只读取你授权的照片；原图、向量和查询都留在本机。	Only approved photos are read. Images, vectors and queries stay on this device.
+可以安装	Ready to install
+可信来源	Trusted source
+可信模型安装进度	Trusted model installation
+可信模型广场	Trusted model catalog
+可增量更新；照片和向量不会上传云端。	Incremental updates. Photos and vectors stay local.
+可对模糊候选做 G2D 复核。	can review ambiguous matches with G2D.
+可导入 .onnx / .ort / .tflite / .mnn，也可导入 CLIP 的 cifar10-text-embeddings.json。	Import .onnx / .ort / .tflite / .mnn or CLIP cifar10-text-embeddings.json.
+可尝试	May work
+可用 /	available /
+可用内存	Available RAM
+可用内存不足：CLIP 预计需要约	Insufficient RAM. CLIP needs about
+可用方案	Available options
+可用空间低于模型字节数与安全余量；未开始网络传输	Insufficient space for model and reserve. Download not started.
+同名模型已存在；普通导入不会覆盖本机文件	Name already exists. Import will not overwrite local files.
+同意并开始	Agree and start
+后端	Backend
+启动 API 后加载推荐；也可以先从模型站下载 GGUF。	Start API for recommendations or download GGUF from the catalog.
+启动服务并检查	Start service and check
+启动本机服务后读取实时资源和模型状态。	Start local service for live resource and model status.
+响应	Response
+固定 artifact 对	Required file pair
+固定 artifact 对不完整，不能加载。	Missing required file. Cannot load.
+固定 revision 与 SHA-256	Pinned revision and SHA-256
+固定来源、字节数和 SHA-256 均匹配，可安全加载	Source, size and SHA-256 match. Ready to load.
+固定标签 sidecar	Fixed label file
+固定标签就绪	Fixed labels ready
+国内镜像（推荐）	China mirror (recommended)
+图像、文本编码器与 tokenizer 已配对，可在诊断通过后用于开放文本检索。	Both encoders and tokenizer paired. Run diagnostics before free-text search.
+图像分类	Image classification
+图像编码器	Image encoder
+图像编码器 + 文本编码器 + tokenizer / embedding sidecar	Image encoder + text encoder + tokenizer / embedding file
+图像编码器与 embedding sidecar 已配对，仅支持 sidecar 内的固定标签；图文搜索仍缺文本编码器。	Image encoder paired with vectors for fixed labels only. Search requires a text encoder.
+图像：	Image:
+图文匹配	Image-text matching
+图片	Image
+图片导入失败	Image import failed
+图片导入失败。请换一张本机图片重试。	Import failed. Try another local image.
+图片已导入	Image imported
+图片已导入。点击开始 OCR 或分类按钮进行本机检查。	Image imported. Tap OCR or classification to test locally.
+图片已读取	Image read
+图片文字识别	Read text in images
+图片无法读取。	Cannot read image.
+基线	Baseline
+声明能力	Claimed capabilities
+处理下面的项目后，点击重新检测。	Resolve the issues below and check again.
+复制命令	Copy command
+复制模型目录	Copy folder path
+复制示例	Copy example
+复制视觉模型目录	Copy vision folder path
+外观	Appearance
+多文件模型缺少	Missing components:
+大小未知	Unknown size
+失败	Failed
+失败原因：	Reason:
+失败，本机服务不可达	failed: local service unavailable
+失败：本机服务不可达	failed: local service unavailable
+存储	Storage
+存储空间不足	Insufficient storage
+存储：	Storage:
+安装前会检查空间，并严格核对字节数与 SHA-256；来源：	Storage, exact size and SHA-256 will be checked. Source:
+安装前检查	Pre-install checks
+安装已取消	Installation cancelled
+安装文件缺失	Installation file missing
+安装本地多模态模型？	Install local multimodal model?
+完成一次测试后在这里查看五维表现	Run a test to see five metrics here
+完成一次跑分后，这里会展示双层分数与五维详情	Run a test to see both scores and five metrics
+完整 SHA-256 校验或校验记录提交未完成；模型保持未受信任	SHA-256 check or record incomplete. Model remains untrusted.
+完整下载约 3.39 GiB；仅写入 MobileCore 应用私有目录。	About 3.39 GiB, saved only in MobileCore private storage.
+官方测试划分已锁定；导入 Oxford-Pets 图像包、CLIP 和 VLM 后才能开始。	Fixed test split. Import Oxford-Pets images, CLIP and VLM to begin.
+实时速度	Current speed
+实测原则	Measurement rules
+实测能力	Tested capabilities
+实验	Experimental
+实验室	Labs
+审查状态未知	Review status unknown
+对应的 TFLite/ONNX 模型。	TFLite/ONNX model.
+对比基准	Baseline
+导入、配对与本机兼容性诊断	Import, pairing and device compatibility
+导入中	Importing
+导入后可直接加载测试	Import to load and test
+导入失败	Import failed
+导入失败，请重新选择文件。	Import failed. Select files again.
+导入已拒绝：同名模型已存在	Import denied. Model name already exists.
+导入已拒绝：文件名属于 Playground 受管路径	Import denied. Filename reserved by Playground.
+导入已暂停，已复制的临时文件将保留。	Import paused. Temporary files retained.
+导入模型	Import model
+导入模型包	Import model package
+导入进度	Import progress
+导出实测报告	Export report
+将仅删除 MobileCore 私有模型目录中的	Only files in the private MobileCore model folder will be removed:
+将从应用私有目录删除	Remove from private storage:
+将从清单固定的 Hugging Face revision 下载	Download from the pinned Hugging Face revision:
+将依次运行五种方法，全部指标只从本机测量记录生成。	Five methods run in sequence. All metrics come from this device.
+将先卸载运行时，再删除这组固定主模型、mmproj、临时文件和校验记录。MobileCode 的对话与证据不会被修改。	Unload the runtime and delete this model, mmproj, temporary files and verification records. MobileCode chats and evidence will be preserved.
+将电量充至 30% 以上，再断开充电器	Charge above 30%, then unplug
+小型 VLM 复核	Small VLM review
+小手机可用，回答质量比 0.5B 明显更好。	Compact phones, better answers than 0.5B.
+小模型优先	Small models first
+小模型但量化更稳，适合日常测试。	Small model with stable quantization for daily tests.
+小模型已在候选集内复核	Candidates reviewed by small model
+尚无可导出的真实测量报告	No measured report to export
+尚无完整视觉模型包，先导入一个任务所需的全部文件。	No complete package. Import all files for one task.
+尚未实测	Untested
+尚未导入文件	No files imported
+尚未建立照片索引	No photo index yet
+尚未开始	Not started
+尚未选择图片	No image selected
+峰值内存	Peak RAM
+工具调用	Tool calls
+已上传	Uploaded
+已下载	Downloaded
+已保留下载进度	Download progress saved
+已加载	Loaded
+已加载模型：无需切换	Already loaded
+已发现	Found
+已取消	Cancelled
+已在本机	On device
+已复制 cURL 示例	cURL example copied
+已安装 · SHA-256 已校验	Installed · SHA-256 Verified
+已安装 · 尚未校验	Installed · Unverified
+已安装 · 已校验	Installed · Verified
+已完成	Completed
+已导入	Imported
+已导入 ·	Imported ·
+已导入视觉模型	Imported vision models
+已展开	Expanded
+已手动释放 CLIP 会话；模型文件和照片索引仍保留。	CLIP released manually. Files and photo index retained.
+已提交	submitted
+已收录 · 暂不可发布	Listed · Not ready for release
+已暂停	Paused
+已暂停，可继续	Paused. Ready to resume
+已有 GGUF 主模型，但缺少匹配的 mmproj 视觉投影文件。	GGUF present. Matching mmproj missing.
+已有 mmproj，但缺少与之匹配的 GGUF 主模型。	mmproj present. Matching GGUF missing.
+已有可信模型安装任务正在运行	A trusted installation is running
+已有实测	Measured
+已有跑分任务	Test already running
+已校验	Verified
+已校验模型正在交给本地 llama.cpp 运行时	Passing verified model to local llama.cpp
+已校验，尚未加载	Verified, not loaded
+已检测到	Detected
+已检测到视觉模型	Vision models found
+已连接	Connected
+已连接服务，但未检测到 GGUF。可先导入模型。	Service connected. Import a GGUF model to continue.
+已连接，可按仅 Wi-Fi 策略下载	Connected · Wi-Fi downloads available
+已选	Selected
+已通过发布门禁 · 尚未发布	Approved for release · Unpublished
+应用保持前台	Keep in foreground
+应用私有存储不足。	Insufficient private storage.
+应用私有存储不足，安装不会启动。	Insufficient private storage. Installation blocked.
+应用私有模型库，支持 GGUF 导入和下载	Private library for GGUF imports and downloads
+应用进入后台，已释放 CLIP 会话；返回相册搜索时会自动恢复。	CLIP released in background. Photo search will restore it automatically.
+建立照片索引	Index photos
+建议使用 0.3B 以下超轻模型，适合简单分类与短文本任务。	Use models below 0.3B for classification and short text.
+建议使用 0.3B–0.6B 小模型，优先选择短上下文任务。	Try 0.3B–0.6B models with short context.
+建议冷却	Let device cool
+开发者接口	Developer API
+开始	Start
+开始 OCR	Start OCR
+开始下载	Download
+开始前检查	Preflight checks
+开始搜索	Start search
+开始标准测试	Start standard test
+开始标准跑分	Run standard test
+开始端侧验证	Run on device
+开始跑分前还会再次校验模型完整性、存储和运行时。	Model integrity, storage and runtime will be checked again before the test.
+张	photos
+张 ·	photos ·
+张实测	tested photos
+张无法读取的照片。	unreadable photos.
+张照片可搜索	searchable photos
+张照片，扫描完成后自动生成向量。	photos. Vectors are created after scanning.
+强项	Strengths
+当前 GGUF 路线仅支持文本/图片/音频输入到文本输出；不支持视频输入和语音输出。	GGUF supports text, images and audio as input and text as output. Video input and voice output are unavailable.
+当前下载或校验已停止；临时下载已清理，正式安装文件未被删除	Operation stopped. Temporary files cleared, installed files retained.
+当前可用 RAM 偏低，建议先选 0.6B/1.5B。	Low RAM. Try 0.6B or 1.5B first.
+当前可用内存低于保守加载门槛，安装不会启动。	Free RAM below safety threshold. Installation blocked.
+当前可用内存低于保守门槛。	Free RAM below safety threshold.
+当前执行基线为 CPU；GPU、NNAPI、QNN 或 NPU 只有在显式接入并通过诊断后才会标记启用。	CPU by default. GPU, NNAPI, QNN and NPU require explicit integration and successful diagnostics.
+当前推荐	Recommended now
+当前文件占用未知：建议先实际下载 GGUF	Unknown size. Download the GGUF first.
+当前构建的测试资源异常，请重新安装	Invalid test resources. Reinstall this build.
+当前没有跑分任务	No test running
+当前版本可管理 MNN 文件，但尚未接入此任务的 MNN 执行链路。	MNN files can be managed, but execution is unavailable for this task.
+当前由 CLIP 在本机按余弦相似度召回；G2D 小模型复核将在后续版本启用。	CLIP ranks locally by cosine similarity. G2D review is planned for a later version.
+当前电量	Battery
+当前设备条件不足	Requirements not met
+当前运行时使用同名文件，尚未匹配清单 SHA-256	Running file has same name. SHA-256 not yet matched.
+当前运行时正在使用这份已校验模型	Verified model in use
+当前阶段	Current stage
+当前默认	Current default
+必须成对导入 GGUF 主模型和匹配的 mmproj 视觉投影文件。	Import the main GGUF and its matching mmproj together.
+快速	Quick
+快速模式	Quick mode
+快速模式 · 仅供预览，不参与榜单	Quick · Preview only, unranked
+快速模式（仅预览）	Quick (preview)
+快速：先看大致性能，不参与榜单。	Quick estimate, excluded from rankings.
+成绩卡生成失败，请稍后重试	Cannot create scorecard. Try again later.
+我已阅读来源与许可说明，同意本次仅通过 Wi-Fi 下载约 3.39 GiB 到 MobileCore 私有目录。	I have read the source and license information and agree to download about 3.39 GiB to MobileCore private storage over Wi-Fi only this time.
+我的	Settings
+我的手机跑出了	My phone scored
+手机端质量和速度比较平衡。	Balanced quality and speed on mobile.
+打开模型广场	Open model catalog
+执行状态待诊断 · GPU/NPU 加速未验证	Diagnostics pending · GPU/NPU unverified
+扩散	Diffusion
+扩散 pipeline 未实现	Diffusion pipeline not implemented
+扩散 readiness 请求失败	Diffusion check failed
+扩散 runtime 未接入	Diffusion runtime unavailable
+扩散模型加载失败	Diffusion model load failed
+扩散模型缺失	Diffusion model missing
+扩散状态：	Diffusion status:
+扩散生成 readiness	Diffusion readiness
+扫描已授权照片并生成本机向量，过程中可随时取消并续建。	Scan permitted photos and create vectors locally. Cancel and resume anytime.
+持续	Sustained
+持续测试	Continuous test
+指标	Metric
+指标已刷新	Metrics refreshed
+按	By
+按设备估算排序，不等同于 Playground 已验证	Sorted by device estimates. Unverified by Playground.
+按设备能力和历史速度排序	Ranked by device capabilities and past speeds
+按设备能力推荐	Device-based suggestions
+授权并建立索引	Allow and index
+授权更多照片后重新建立索引。	Grant access to more photos and rebuild.
+接口能力	API features
+推嘛	TuiMa
+推理	Inference
+推理指标已刷新 ·	Inference metrics refreshed ·
+推理指标暂不可用	Inference metrics unavailable
+推理请求失败	Inference request failed
+推理超时	Inference timed out
+推荐	Recommended
+推荐原因：	Reason:
+推荐暂不可用，请先启动本机服务。	Start local service for recommendations.
+推荐模型	Recommended models
+描述人物、物体、动物、颜色或场景	Describe people, objects, animals, colors or scenes
+提升	Gain
+提示词校验失败	Prompt verification failed
+搜索	Search
+搜索 Qwen、Q4_K_M、0.5B...	Search Qwen, Q4_K_M, 0.5B…
+搜索、筛选并下载可运行模型	Search, filter and download compatible models
+搜索本机照片	Search local photos
+搜索模型 · 准备中	Search model · Preparing
+搜索模型 · 失败	Search model · Failed
+搜索模型 · 已就绪 · 身份已验证	Search model · Ready · Verified
+搜索模型 · 已就绪 · 身份未验证	Search model · Ready · Unverified
+搜索模型 · 已释放	Search model · Released
+搜索模型 · 待准备	Search model · Not ready
+搜索结果	Search results
+操作失败	Operation failed
+操作失败，请稍后重试	Operation failed. Retry later.
+操作完成，但状态响应无法解析	Operation complete. Invalid status response.
+数据集	Dataset
+文件	Files
+文件不完整	Incomplete files
+文件完整不代表运行兼容；每个模型包都需要通过本机诊断。	Complete files do not guarantee compatibility. Run diagnostics for each package.
+文件就绪	Files ready
+文件已下载，但运行时未能加载	Downloaded but failed to load
+文件已保存到本机，尚未加载	Saved locally, not loaded
+文件已发现，尚未按 Playground SHA-256 校验	File found. Playground SHA-256 not yet checked.
+文件已在本机，尚未加载到内存	File on device, not yet in RAM
+文件或网络错误	File or network error
+文件摘要不匹配，不能加载；请清理后重新安装。	Checksum mismatch. Clean up and reinstall.
+文件校验失败	File verification failed
+文本 tokenizer	Text tokenizer
+文本编码器	Text encoder
+文本编码器已导入，但缺少	Text encoder imported. Missing
+断开充电器，等待电量状态稳定	Unplug and wait for battery status to stabilize
+旗舰机体验大参数量，优先看内存余量。	Large flagship model. Check free RAM first.
+旗舰机可尝试的大模型，适合展示 reasoning。	Large reasoning model for flagship phones.
+无概率	No probability
+无法唯一确认当前运行模型，文件保持不变	Cannot identify the active model. Files unchanged.
+无法安全释放 CLIP 内存，跑分已取消。	Cannot safely release CLIP. Test cancelled.
+无法安全释放 CLIP，已取消 Omni 加载	Cannot safely release CLIP. Omni loading cancelled.
+无法安全释放 CLIP，已取消模型加载	Cannot safely release CLIP. Load cancelled.
+无法打开 Playground 项目	Cannot open Playground
+无法打开所选图片	Cannot open selected image
+无法打开所选文件	Cannot open file
+无法打开所选视觉模型	Cannot open selected vision model
+无法打开模型来源	Cannot open source
+无法打开这张照片	Cannot open photo
+无法清除本机照片索引，请稍后重试。	Cannot clear photo index. Try again later.
+无法确认运行时状态，模型文件保持不变	Runtime status unknown. Model files unchanged.
+无法解析主机	Cannot resolve host
+无法进入运行时互斥卸载，未删除任何文件	Cannot obtain exclusive access. No files removed.
+时间未知	Time unknown
+明确同意本次 Omni 模型下载	Confirm this Omni download
+是当前主要瓶颈。	is the main bottleneck.
+暂停	Pause
+暂停下载	Pause download
+暂停中...	Pausing…
+暂无 v2 跑分报告	No v2 reports yet
+暂无历史记录。完成跑分后，最近 10 次结果会保存在本机。	No history yet. The last 10 results are kept on this device.
+暂无已加载模型	No model loaded
+暂无本地模型	No local models
+暂无本机记录	No local entries
+暂无相同设备、模型、规格与模式的上一次成绩。	No earlier score with the same device, model, configuration and mode.
+暂无结果；可以点搜索重试。	No results. Try searching again.
+暂时不能开始	Cannot start yet
+暂时没有可搜索照片	No searchable photos
+更换基准	Change baseline
+更新索引	Update index
+替换文件	Replace files
+最多保存 50 份 v2 报告	Stores up to 50 v2 reports
+最小下载包，低内存手机优先试这个。	Smallest download for low-memory phones.
+最新 TuiMa v2 报告	Latest TuiMa v2 report
+最近 10 次 v2 测试	Last 10 v2 tests
+最近成绩	Latest score
+最近模型	Recent models
+最高温度	Peak temperature
+有照片无法安全解码；已保留可续建的索引。	Some photos could not be decoded safely. Index retained.
+服务已停止	Service stopped
+服务已停止，请重启 API 后刷新推荐。	Service stopped. Restart API and refresh suggestions.
+服务已启动	Service started
+服务未连接	Service disconnected
+未下载	Not downloaded
+未声明	Unspecified
+未安装	Not installed
+未完成	incomplete
+未导入视觉模型	No vision models imported
+未导入视觉模型。	No vision models imported.
+未找到 GGUF	GGUF not found
+未找到 GGUF 模型	GGUF model not found
+未检测到 Wi-Fi	No Wi-Fi detected
+未生成完整实验结果，请检查模型、数据集和设备状态后重试。	Incomplete experiment. Check models, dataset and device, then retry.
+未生成成绩	No score
+未知	Unknown
+未知类别	Unknown class
+未获得完整模型文件	Incomplete model file
+未获得照片访问权限，未建立任何索引	No photo permission. No index created.
+未识别到文字	No text recognized
+未选择数据集	No dataset selected
+未配置	Not configured
+本地令牌	Local token
+本地发现	Local discovery
+本地多模态	Local multimodal models
+本地多模态已加载	Multimodal model loaded
+本地小模型从注册工具中选择分支（无真值）	Small local model selects registered tools without ground truth
+本地文件	Local files
+本地文件 · 待校验	Local file · Unverified
+本地模型 SHA-256 复核通过	Local model SHA-256 verified
+本地模型启动复核失败	Startup model verification failed
+本地照片	Local photos
+本地相册搜索	Local photo search
+本地视觉搜索	Local visual search
+本机	Local
+本机 AI 性能成绩	On-device AI score
+本机 AI 性能测试	On-device AI benchmark
+本机 AI 能力：	Device AI:
+本机 API 与诊断	Local API and diagnostics
+本机 API、服务与诊断路由	Local API, services and diagnostics
+本机准备度	Device readiness
+本机召回	Local matches
+本机回复	Local response
+本机地址	Local address
+本机处理	On-device processing
+本机处理状态	Local processing status
+本机接口	Local API
+本机接口请求失败	Local API request failed
+本机推理服务不可用	Local inference unavailable
+本机服务	Local service
+本机服务不可达，模型文件保持不变	Service unavailable. Files unchanged.
+本机服务已停止	Local service stopped
+本机服务已启动	Local service started
+本机服务未完成请求，请刷新后重试。	Local request incomplete. Refresh and retry.
+本机服务状态不可确认，未删除任何文件	Local service status unknown. No files removed.
+本机榜已刷新	Local ranking refreshed
+本机榜已刷新 ·	Local ranking refreshed ·
+本机榜暂不可用	Local ranking unavailable
+本机榜请求异常	Local ranking request failed
+本机模型	Local models
+本机模型库	Local library
+本机模型库与端侧运行状态	Local library and runtime status
+本机没有发现清单中的模型文件	Listed model file not found locally
+本机照片索引已清除	Photo index cleared
+本机照片索引损坏，请清除后重新建立。	Photo index corrupt. Clear and rebuild it.
+本机照片索引损坏，请重新建立。	Photo index corrupt. Rebuild it.
+本机状态	Local status
+本机生命周期操作未完成。	Local operation incomplete.
+本机索引 ·	Local index ·
+本机索引写入失败，请检查可用空间后重试。	Index write failed. Check free space and retry.
+本机索引未完成	Local index incomplete
+本机索引没有返回可排序的候选照片。	No matching photos in the local index.
+本次	Current
+本次测试不会生成成绩，已经完成的诊断数据仍会保存在本机。	No score will be generated. Completed diagnostics stay on device.
+本次测试结果	Test results
+本次结果无榜单资格	Unranked result
+本次跑分未完成	Test incomplete
+本次跳过	Skipped
+条	entries
+来源、许可、哈希与端侧证据可追溯	Traceable sources, licenses, hashes and device tests
+来源不匹配	Source mismatch
+来源与许可	Source and license
+来源仓已发布 · 可直接下载	Repository published · Direct download
+来源仓已发布 · 暂未开放直装	Repository published · Direct installation unavailable
+来源声明，未做法律审查	Source declaration, no legal review
+查看 Hugging Face 来源	View on Hugging Face
+查看 Playground 项目	View Playground project
+查看五维结果  →	View five metrics →
+查看发布仓库	View repository
+查看固定来源	View pinned source
+查看固定版本来源	View pinned version
+查看本地 GGUF 模型	View local GGUF models
+查看本机文件	View local files
+查看本次结果	View results
+查看来源	View source
+查看诊断	View diagnostics
+查看跑分结果	View results
+查看跑分进度	View progress
+标准	Standard
+标准分	Score
+标准模型	Standard model
+标准模型 ·	Standard model ·
+标准模型下载失败	Download failed
+标准模型下载已暂停	Download paused
+标准模型下载进度	Model download progress
+标准模型下载项暂不可用	Standard model download unavailable
+标准模型加载失败	Standard model load failed
+标准模型已下载	Standard model downloaded
+标准模型已就绪。测试时会自动启动本机服务。	Standard model ready. Service starts automatically during the test.
+标准模型校验失败	Standard model verification failed
+标准模型，下载完成后即可开始。	standard model. Start after downloading.
+标准模式	Standard mode
+标准模式 ·	Standard ·
+标准模式具备榜单资格；快速模式用于预览，压力模式观察持续性能。	Standard runs are ranked. Quick previews performance. Stress measures sustained performance.
+标准跑分模型	Benchmark model
+标准：统一规格重复 3 次，可生成榜单成绩。	Three identical runs for a ranked score.
+校验 artifact	Verify files
+校验中	Verifying
+校验后的临时文件未能原子切换为正式模型；不会加载半安装文件	Could not atomically rename verified file. Partial model will not load.
+校验失败	Verification failed
+校验读取失败	Verification read error
+样本	Sample
+样本数	Samples
+核	cores
+核 · 可用内存	cores · Free RAM
+格式	Format
+检查	Check
+检查安装空间	Check storage
+检查模型	Check model
+检查网络后可继续	Check network to resume
+检测	Detection
+检测 + 识别两段式，中文场景更稳	Detection then recognition, better for Chinese
+检测中	Checking
+模型	Models
+模型 SHA-256 校验通过，请再次点击加载	SHA-256 verified. Tap Load again.
+模型下载失败	Download failed
+模型下载失败：	Download failed:
+模型下载已取消	Download cancelled
+模型下载未完成	Download incomplete
+模型与校验记录已移除	Model and verification records removed
+模型仍在加载，暂不删除文件	Still loading. Files retained.
+模型仍在加载，请等待加载完成后再卸载	Wait for loading to finish before removal
+模型信任状态已失效，正在后台重新校验	Verification expired. Checking in background.
+模型准备未完成	Model preparation incomplete
+模型列表	Model list
+模型列表已刷新 ·	Models refreshed ·
+模型列表暂不可用	Model list unavailable
+模型加载中	Loading model
+模型加载失败	Could not load model
+模型加载失败，请确认服务已启动	Load failed. Check that the service is running.
+模型包	Model package
+模型包就绪	Package ready
+模型卸载失败，文件保持不变	Removal failed. Files unchanged.
+模型发生变化，请重新建立本机照片索引。	Model changed. Rebuild the photo index.
+模型导入失败	Model import failed
+模型已下载	Model downloaded
+模型已下载：	Model downloaded:
+模型已加载	Model loaded
+模型已加载：	Model loaded:
+模型已卸载	Model removed
+模型已安装并校验，可选择加载	Installed and verified. Ready to load.
+模型已导入	Model imported
+模型已校验安装，但本地运行时未能加载	Verified and installed, but local loading failed
+模型已通过 SHA-256 校验	Model SHA-256 verified
+模型广场	Model catalog
+模型文件尚未保存在本机	Model not saved locally
+模型文件已就绪；输入尺寸、输出张量和算子支持仍需运行诊断确认。	Files ready. Check input size, output tensors and operator support.
+模型是否可用、设备是否适合、跑分结果如何，都以本机真实状态为准。	Model availability, device compatibility and scores reflect this phone’s actual state.
+模型来源不匹配	Model source mismatch
+模型标识无效，无法加载	Invalid model ID. Cannot load.
+模型校验失败	Model verification failed
+模型校验已取消	Verification cancelled
+模型校验未完成	Verification incomplete
+模型校验未通过	Verification failed
+模型正在本机运行时中使用	Model active on device
+模型状态	Model status
+模型目录	Model folder
+模型目录已复制	Folder path copied
+模型站	Model hub
+模型运行中	Model running
+模式	Mode
+次	runs
+次 ·	runs ·
+次端侧推理 ·	local inferences ·
+次计分。	scored runs.
+正在	In progress
+正在下载	Downloading
+正在下载标准模型	Downloading standard model
+正在下载模型	Downloading model
+正在从 ModelScope 拉取仓库详情和 GGUF 文件列表...	Fetching repository details and GGUF files from ModelScope…
+正在从本机向量索引计算 CLIP 余弦相似度。	Computing CLIP cosine similarity using the local index.
+正在估算	Estimating
+正在停止当前推理并保存诊断信息。	Stopping inference and saving diagnostics.
+正在写入可续传临时文件；尚未作为模型安装	Saving resumable temporary file. Model not installed yet.
+正在写入应用模型库	Writing to model library
+正在准备	Preparing
+正在准备模型	Preparing model
+正在加载	Loading
+正在加载 GGUF，已释放 CLIP 会话以避免两个模型同时占用内存。	Loading GGUF. CLIP released to avoid holding both models in RAM.
+正在加载 Omni GGUF，已释放 CLIP 会话以避免内存叠加。	Loading Omni GGUF. CLIP released to save RAM.
+正在加载模型	Loading model
+正在加载模型：	Loading model:
+正在发现可搜索照片	Finding searchable photos
+正在取消可信模型操作	Cancelling model operation
+正在取消；已完成的向量会保存供下次续建	Cancelling. Completed vectors will be saved for later.
+正在后台校验模型 SHA-256	Checking SHA-256 in background
+正在启动本地 API 并发送测试请求...	Starting local API and sending a test request…
+正在处理	Processing
+正在复制到本机视觉模型目录，离开页面后可继续显示进度。	Copying to vision folder. Progress persists across screens.
+正在复制图片到本机视觉工作区...	Copying image to local workspace…
+正在安全取消	Cancelling safely
+正在导入	Importing
+正在导入图片	Importing image
+正在导入模型：	Importing model:
+正在导入视觉模型	Importing vision model
+正在导入视觉模型：	Importing vision model:
+正在搜索	Searching
+正在搜索本机照片	Searching local photos
+正在校验	Verifying
+正在校验电量、温度、存储和模型完整性。	Checking battery, temperature, storage and model integrity.
+正在核对固定字节数与 SHA-256，校验完成前不会加载。	Checking exact size and SHA-256 before loading.
+正在核对精确字节数与 SHA-256，完成前不会加载	Checking exact size and SHA-256 before loading
+正在检查	Checking
+正在检查 OCR 引擎...	Checking OCR engine…
+正在检查模型安装空间	Checking storage for installation
+正在检查空间	Checking storage
+正在检查设备	Checking device
+正在生成图像向量	Creating image vectors
+正在确认当前运行模型	Checking active model
+正在确认本地语言模型状态，请稍后重试。	Checking local language model. Try again shortly.
+正在确认私有目录可容纳模型与安全余量	Checking space for model and safety margin
+正在等待设备冷却	Waiting for cooldown
+正在计分	Scoring
+正在释放视觉模型内存	Releasing vision model memory
+正在预热	Warming up
+正在验证	Validating
+此页面不能点击其他 App、登录账号或下单。Phone Use、交易审批与证据链仍由 MobileCode 控制。	This screen cannot operate other apps, sign in or order items. MobileCode controls Phone Use, transaction approvals and evidence.
+每次读取实时值，不缓存授权	Live values, consent required each time
+没有匹配的 GGUF，试试 qwen / q4 / 0.5b	No GGUF matches. Try qwen / q4 / 0.5b
+没有发现可建立索引的照片。授权更多照片后再试。	No photos to index. Grant access to more and retry.
+没有正在下载的任务	No active downloads
+没有生成成绩，你可以随时重新开始。	No score generated. Restart at any time.
+浅色	Light
+测 CIFAR10	Test CIFAR10
+测 MNIST	Test MNIST
+测试失败	Test failed
+测试失败，请确认本机服务已启动，并且模型可加载。	Test failed. Check local service and model availability.
+测试完成 ·	Test complete ·
+测试未完成	Test incomplete
+测试模式	Test mode
+测试正在运行	Test running
+测试正在运行，请保持应用在前台。	Keep the app open during the test.
+深色	Dark
+清单要求的受管文件已不存在；不会把残留文件视为完整安装	Required file missing. Remaining files do not count as a complete installation.
+清理临时文件	Clear temporary files
+清理本地文件	Clean up local files
+清除已有索引	Clear existing index
+清除搜索	Clear search
+清除索引	Clear index
+温度	Temperature
+温度变化	Temperature change
+温控	Thermals
+点击检查模型刷新后端状态。	Tap Check model to refresh backend status.
+照片	Photo
+照片搜索描述	Photo description
+照片来源已失效	Photo source unavailable
+状态响应无法解析	Invalid status response
+独立生成模型基线	Standalone generative baseline
+独立视觉后端	Separate vision backend
+独立视觉后端，不占用 GGUF 模型库	Separate vision backend outside the GGUF library
+生成速度	Generation speed
+用于召回；	for retrieval,
+由 CLIP 余弦相似度排序，未应用校准阈值	CLIP cosine ranking without a calibrated threshold
+由 Harzva 转换	Converted by Harzva
+由模型官方上游发布	Published by the original model provider
+由第三方转换，保留原转换者署名	Third-party conversion with original credit
+电量	Battery
+电量低于 30% 或无法读取	Battery below 30% or unreadable
+电量变化	Battery change
+界面语言	Language
+的角色或格式与此任务不匹配，请替换后再诊断。	has the wrong role or format. Replace before testing.
+目录不可用	Catalog unavailable
+目录异常	Catalog error
+相册	Gallery
+相册索引 · 失败	Photo index · Failed
+相册索引 · 已就绪	Photo index · Ready
+相册索引 · 已授权	Photo index · Access granted
+相册索引 · 扫描中	Photo index · Scanning
+相册索引 · 未授权	Photo index · No access
+相册索引 · 索引中	Photo index · Indexing
+相册访问已撤销，请重新授权后建立索引	Photo access revoked. Grant access again to index.
+相册访问已撤销，请重新授权后建立索引。	Photo access revoked. Grant access again to index.
+相对稳定	Fairly stable
+真实端侧报告已保存。	On-device report saved.
+真实端侧推理运行中；进度会按 CLIP 与 VLM 阶段更新。	Running on device. Progress updates after each CLIP and VLM stage.
+研究	Research
+确认取消	Confirm cancellation
+确认移除	Confirm removal
+社区候选	Community models
+社区搜索 · 未验证	Community search · Unverified
+离线运行 · 数据仅留本机	Offline · Data stays on this device
+离线运行，数据仅留本机。查看隐私与本机数据	Offline. Data stays on device. View privacy and local data.
+私密	Private
+秒	s
+秒，避免温度影响下一轮。	seconds to cool down before the next run.
+移动模型适配、来源与端侧证据广场	Mobile model compatibility, sources and test results
+移除	Remove
+移除不匹配文件	Remove mismatched files
+移除模型包？	Remove model package?
+移除残留文件	Remove remaining files
+移除错误文件	Remove invalid files
+稳定	Stability
+稳定优先	Stability first
+端侧 AI 一眼看清。模型、设备和跑分均以本机真实状态为准	On-device AI overview based on actual model, device and benchmark data
+端侧 AI 控制台	On-device AI
+端侧 AI，一眼看清	On-device AI at a glance
+第	Result
+第三方转换	Third-party conversion
+等待同样本实测	Awaiting matching samples
+等待基线实测	Awaiting baseline
+等待实测	Awaiting test
+等待开始	Waiting to start
+等待开始，共五个阶段	Waiting · Five stages
+等待当前跑分结束或先取消	Wait for the current test or cancel it
+等待数据与模型	Waiting for data and models
+等待服务返回	Awaiting service
+等待本机服务返回	Awaiting local service
+等待资源	Waiting for resources
+等待选择	Awaiting selection
+等待配置	Waiting for setup
+系统请求回收内存，已释放 CLIP 会话；模型文件和本机索引仍保留。	CLIP released to free memory. Files and index retained.
+索引与 CLIP 模型就绪后，即可用自然语言搜索照片。	Search by description once the index and CLIP are ready.
+索引已取消；已完成的本机向量会在重试时复用。	Indexing cancelled. Completed vectors will be reused.
+索引已暂停；完成的向量已请求保存，可重新加载模型后续建。	Index paused. Saving vectors requested. Reload the model to resume.
+约	About
+约 469 MB	About 469 MB
+线程	threads
+结果	Results
+统一模型、统一提示词、评分算法固定	Fixed model, prompt and scoring algorithm
+继续	Resume
+继续下载	Resume download
+继续导入	Resume import
+继续跑分	Continue test
+缺失	Missing
+缺少 CLIP 图像编码器。	Missing CLIP image encoder.
+缺少 CLIP 文本编码器；也可导入 JSON embedding sidecar 进行固定标签验证。	Missing CLIP text encoder. Import JSON vectors for fixed labels instead.
+缺少 TuiMa 标准模型	Standard TuiMa model missing
+缺少 YOLO 模型文件（ONNX / ORT / TFLite）。	Missing YOLO model (ONNX / ORT / TFLite).
+缺少 openai-clip-vit-b16-image.onnx，请先导入视觉模型。	Missing openai-clip-vit-b16-image.onnx. Import the vision model.
+缺少 openai-clip-vit-b16-text.onnx；固定标签 sidecar 不能用于任意文本搜索。	Missing openai-clip-vit-b16-text.onnx. Fixed labels cannot handle free text.
+缺少 vocab.json、merges.txt 或 tokenizer_config.json。	Missing vocab.json, merges.txt or tokenizer_config.json.
+缺少可比较的有效成绩	No valid scores to compare
+缺少标准模型	Standard model missing
+缺文件	Missing files
+网络	Network
+网络中断时保留受限 .part 文件；再次下载会从断点继续	A partial .part file is retained to resume after network loss
+网络超时	Network timeout
+网络：	Network:
+耗时	Elapsed
+能力洞察 ·	Insights ·
+能力解读	Analysis
+能力边界	Capabilities and limits
+自然语言检索	Natural language search
+至少 30%	At least 30%
+至少一个受管文件无法删除；当前状态不会显示为已卸载	Some files could not be removed. Removal incomplete.
+良好	Good
+补齐文件	Add missing files
+表现良好	Good
+观察	Monitor
+规则回退	Rule fallback
+规则基线 + Agentic 路由 · 同设备实测	Rules and Agentic routing on one device
+视觉	Vision
+视觉 OCR	Vision OCR
+视觉后端已检查	Vision backend checked
+视觉后端已检查 ·	Vision backend checked ·
+视觉后端暂不可用	Vision backend unavailable
+视觉后端未安装	Vision backend not installed
+视觉实验室	Vision lab
+视觉模型	Vision models
+视觉模型内存释放失败，未加载 GGUF	Could not release vision memory. GGUF not loaded.
+视觉模型包已移除，请重新准备 CLIP 搜索模型。	Vision package removed. Prepare CLIP search again.
+视觉模型导入失败	Vision model import failed
+视觉模型导入失败。支持 ONNX / ORT / TFLite / MNN / JSON / TXT / GGUF / mmproj。	Import failed. Supported: ONNX / ORT / TFLite / MNN / JSON / TXT / GGUF / mmproj.
+视觉模型已导入	Vision model imported
+视觉模型已检查 ·	Vision models checked ·
+视觉模型库	Vision library
+视觉模型文件为空	Empty vision model file
+视觉模型暂不可用	Vision models unavailable
+视觉模型目录已复制	Vision folder path copied
+视觉模型目录已复制。	Vision folder path copied.
+视觉模型管理	Vision models
+视觉能力状态	Vision capabilities
+视觉识别	Image recognition
+计分	Scoring
+记录状态	Record status
+许可：	License:
+论文	Paper
+设备存储已使用	Storage used
+设备条件尚未通过，请先重新检查	Requirements unmet. Check again.
+设备条件满足；仍需阅读来源与许可说明并逐次明确同意。	Device ready. Read the source and license and confirm each download.
+设备温度	Device temperature
+设备温度过高	Device too hot
+设备温控	Thermal state
+证据门禁	Evidence requirements
+识别文本、耗时和后端状态	Text, elapsed time and backend
+识别结果	Recognition results
+试聊	Test chat
+试聊完成 ·	Test chat complete ·
+试试“海边穿红衣服的人”或“有柱状图的会议照片”。	Try “person in red by the sea” or “meeting with a bar chart”.
+该文件名由可信模型安装器管理，不能用普通导入覆盖	Managed by trusted installer. Regular import cannot overwrite it.
+该模型已有安装或校验任务	Installation or verification in progress
+请保持应用在前台	Keep the app open
+请允许通知权限后再启动服务	Allow notifications before starting service
+请先为授权照片建立本机索引。	Index approved photos first.
+请先导入	First import
+请先导入 GGUF 模型	Import a GGUF model first
+请先把 Oxford-Pets、CLIP 与 Qwen VLM 资源放入应用 G2D 目录	Place Oxford-Pets, CLIP and Qwen VLM in the app’s G2D folder first
+请先选择一张图片。	Choose an image first.
+请先选择图片	Choose an image first
+请在下方点选另一条同规格成绩	Choose another matching result below
+请放入 .onnx / .ort / .tflite / .mnn 到视觉模型目录。	Place .onnx / .ort / .tflite / .mnn in the vision folder.
+请断开充电	Unplug charger
+请求只在本机服务内处理。	Requests are processed locally.
+请求失败，请确认模型已加载后再试。	Request failed. Check that the model is loaded and retry.
+请稍等，正在连接 ModelScope。	Connecting to ModelScope…
+请选择另一条成绩	Choose a different score
+请选择图片。OCR 引擎接入后，这里会显示识别文本和耗时。	Select an image. With OCR enabled, text and elapsed time appear here.
+读取本机跑分榜	Local leaderboard
+跑分	Benchmark
+跑分与模型推理默认在手机内完成	Benchmarks and inference run on your phone by default
+跑分完成	Test complete
+跑分完成 ·	Test complete ·
+跑分已取消	Test cancelled
+跑分总进度	Overall progress
+跑分无效	Invalid result
+跑分无效，已完成	Invalid test. Completed
+跑分清单校验失败，当前构建不可计分。	Benchmark manifest invalid. Scoring disabled for this build.
+跑分记录	Test history
+跑分进行中	Benchmark running
+跑分进行中，请保持应用在前台	Keep the app open during the test
+跑分门禁：	Test requirements:
+跑分需要加载 GGUF，已释放 CLIP 会话；照片索引仍保留。	CLIP released for GGUF testing. Photo index retained.
+跟随系统	System
+跟随系统、浅色或深色显示	System, light or dark theme
+路由占比	Route share
+路由器 P50	Router P50
+轻量 reasoning 体验，适合演示推理链路。	Lightweight reasoning demo.
+运行	Run
+运行中 · 来源待校验	Running · Source unverified
+运行已经结束；缺失指标继续标记为“等待实测”，不会自动补值。	Run complete. Missing metrics stay marked “Awaiting test”.
+运行建议	Recommendations
+运行时	Runtime
+运行时已确认这组固定 artifact；实际能力仍以 /health 为准。	Runtime confirmed both files. See /health for actual capabilities.
+运行时或文件状态无法安全确认，未完成卸载	Cannot verify runtime or files. Removal incomplete.
+运行时拒绝了已校验的 mmproj。	Runtime rejected verified mmproj.
+运行时未能加载已校验模型。	Cannot load verified model.
+运行时未能加载模型	Runtime failed to load the model
+运行时正在校验并映射模型	Verifying and mapping model into memory
+运行诊断	Run diagnostics
+还差一个标准模型	Standard model required
+还没有导入视觉模型。可导入 ONNX / ORT / TFLite / MNN，CLIP 可配 JSON，VLM 需 GGUF + mmproj。	Import ONNX / ORT / TFLite / MNN. JSON is optional for CLIP. VLM requires GGUF + mmproj.
+还没有成绩	No scores yet
+还没有有效成绩	No valid scores yet
+进度	Progress
+进度：0B / 未知 (0%)	Progress: 0 B / unknown (0%)
+连接失败	Connection failed
+适合 0.5B–1.5B 本地语言模型，可用于日常对话、摘要和轻量写作。	0.5B–1.5B models for chat, summaries and short writing.
+适合 0.5B–1B 本地语言模型，可用于短对话、摘要和离线问答。	0.5B–1B models for short chats, summaries and offline Q&A.
+适合中高端手机，质量优先时选择。	Quality first for midrange and high-end phones.
+适合当前设备配置。	Suitable for this device.
+适合快速验证 API、下载和加载链路。	Quick API, download and loading checks.
+适合跑分	Ready to test
+适合高内存旗舰机，下载前确认存储和散热。	High-memory flagships. Check storage and cooling first.
+适配	Compatibility
+适配等级	Compatibility
+选择图片	Choose image
+选择图片做 OCR	Choose image for OCR
+选择对比基准	Select baseline
+选择数据集和样本范围后开始；此页不会预填任何准确率。	Select dataset and samples to start. Accuracy comes from actual runs.
+选择更多并建立索引	Select more and index
+选择更多并更新索引	Select more and update
+通知权限未授予，无法启动前台服务	Notification permission required for foreground service
+速度	Speed
+速度、首字、内存	Speed, first token, memory
+速度优先	Speed first
+速度单位 tok/s；仅比较相同设备、模型、后端、规格与测试模式。	Speed in tok/s. Compare only identical devices, models, backends, settings and modes.
+部分授权照片已被移动或删除，请重新扫描。	Some photos moved or deleted. Scan again.
+释放模型内存	Release model memory
+释放至少 512 MB 加标准模型体积的空间	Free at least 512 MB plus the standard model size
+重定向缺少 Location	Redirect missing Location
+重定向过多	Too many redirects
+重新下载	Download again
+重新下载并校验	Download again and verify
+重新下载标准模型，确保文件完整	Download the standard model again to ensure file integrity
+重新准备	Prepare again
+重新加载搜索模型	Reload search model
+重新导入	Import again
+重新建立索引	Rebuild index
+重新扫描	Rescan
+重新校验	Verify again
+重新检查	Check again
+重新检查空间	Check storage again
+重新检查设备条件	Recheck requirements
+重新检测	Check again
+重新跑分	Run again
+重新阅读并安装	Review and install again
+重新验证	Validate again
+重试加载	Retry loading
+重试卸载	Retry removal
+重试原子安装	Retry atomic install
+重试验证	Retry verification
+量化	Quantization
+锁屏静置几分钟，等待设备降温	Lock the screen and let the phone cool for a few minutes
+阅读说明并同意下载	Review and approve download
+隐私、本机数据与实验室	Privacy, device data and labs
+隐私与本机数据	Privacy and local data
+需要	Requires
+需要处理	Action required
+需要模型	Model required
+需要通知权限才能在跑分期间保持本机服务运行。	Allow notifications to keep the service running during tests.
+非常突出	Excellent
+页面已关闭，正在释放 CLIP 会话；模型文件和本机索引仍保留。	Page closed. Releasing CLIP. Files and index retained.
+预热	Warm-up
+预览	Preview
+预计内存	Estimated RAM
+预计剩余	Time left
+预计基线	Expected baseline
+首字响应	First token
+首页	Home
+验证失败	Validation failed
+验证完成	Validation complete
+验证运行中	Validation running
+高内存手机的推荐甜点位，质量更接近可用助手。	Higher quality assistant for phones with ample RAM.
+高级	Advanced
+高级功能	Advanced features
+高置信走 CLIP，其余走候选验证器	CLIP for high confidence, otherwise verify candidates
+默认自动对比上一次同规格成绩	Defaults to the previous matching score
+（文件	(file
+，已选择	, selected
+，当前对比基准	, current baseline
+，当前查看	, currently viewing
+，点击查看详情	, tap for details
+，点击设为对比基准	, tap to set baseline
+，状态为“来源声明，未做法律审查”。下载包含 Q4_K_M 主模型和 Q8_0 mmproj；每个文件都必须通过固定字节数和 SHA-256 校验。	, declared by source without legal review. Both Q4_K_M and Q8_0 mmproj must match the pinned sizes and SHA-256.
+，请保持应用在前台。	, keep the app open.
+，这部分不计分。	, excluded from scoring.
+：CPU · GPU/NNAPI delegate 未添加	: CPU · no GPU/NNAPI delegate
+：CPU · NNAPI/QNN/GPU 执行器未注册	: CPU · NNAPI/QNN/GPU unavailable
+：CPU（gpu_layers=0） · GPU/NPU 未启用	: CPU (gpu_layers=0) · GPU/NPU disabled
